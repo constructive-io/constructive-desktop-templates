@@ -1,13 +1,8 @@
 import type { PluginHost } from "@constructive-desktop/plugin-sdk";
 
-const SESSION_QUERY = `query DesktopPluginSession {
-  currentUserId
-}`;
+import { createAuthClient } from "./graphql-adapter.ts";
 
 export async function hasCurrentSession(host: PluginHost): Promise<boolean> {
-  const data = await host.graphql<{ currentUserId: string | null }>(
-    "auth",
-    SESSION_QUERY,
-  );
+  const data = await createAuthClient(host).query.currentUserId().unwrap();
   return data.currentUserId !== null;
 }

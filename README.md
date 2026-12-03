@@ -26,6 +26,13 @@ to the Desktop app’s dependencies and statically import and register its
 `plugin` export in `apps/desktop/src/plugins/installed.ts`. Rebuild Desktop
 and open the plugin from the sidebar tool menu.
 
+Each generated plugin includes `AGENTS.md` and the
+[Desktop plugin development skill](plugin/.agents/skills/constructive-desktop-plugin/SKILL.md).
+The example ships with Constructive’s generated Auth SDK and a host adapter
+instead of handwritten GraphQL.
+The generated package runs its GraphQL source guard as part of `pnpm test`;
+run it independently with `pnpm check:graphql` from the package.
+
 ## Planned: `workspace`
 
 A `workspace` template for building your own Desktop is planned once the

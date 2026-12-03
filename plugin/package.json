@@ -13,7 +13,11 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --test \"src/**/*.test.ts\""
+    "test": "pnpm run check:graphql && node --experimental-strip-types --test \"src/**/*.test.ts\"",
+    "check:graphql": "node scripts/check-graphql.mjs"
+  },
+  "dependencies": {
+    "@constructive-io/sdk": "1.22.5"
   },
   "devDependencies": {
     "@constructive-desktop/plugin-sdk": "link:____sdkPath____",
