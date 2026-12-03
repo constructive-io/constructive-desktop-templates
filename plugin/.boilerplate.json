@@ -1,0 +1,50 @@
+{
+  "type": "module",
+  "requiresWorkspace": "pnpm",
+  "questions": [
+    {
+      "name": "____moduleName____",
+      "message": "Package folder name (e.g. plugin-status)",
+      "required": true
+    },
+    {
+      "name": "____packageScope____",
+      "message": "Package scope without @",
+      "default": "local",
+      "required": true
+    },
+    {
+      "name": "____pluginId____",
+      "message": "Unique plugin ID (e.g. status)",
+      "required": true
+    },
+    {
+      "name": "____pluginTitle____",
+      "message": "Plugin title",
+      "required": true
+    },
+    {
+      "name": "____moduleDesc____",
+      "message": "Short plugin description",
+      "required": true
+    },
+    {
+      "name": "____fullName____",
+      "message": "Author name",
+      "defaultFrom": "git.user.name",
+      "required": true
+    },
+    {
+      "name": "____email____",
+      "message": "Author email",
+      "defaultFrom": "git.user.email",
+      "required": true
+    },
+    {
+      "name": "____sdkPath____",
+      "message": "Path to the Desktop plugin SDK, relative to the generated package",
+      "default": "../plugin-sdk",
+      "required": true
+    }
+  ]
+}

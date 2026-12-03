@@ -1,0 +1,31 @@
+{
+  "name": "@____packageScope____/____moduleName____",
+  "version": "0.0.1",
+  "description": "____moduleDesc____",
+  "author": "____fullName____ <____email____>",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "files": [
+    "src",
+    "!src/**/__tests__",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test \"src/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@constructive-desktop/plugin-sdk": "link:____sdkPath____",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@constructive-desktop/plugin-sdk": "0.0.0",
+    "@constructive-io/ui": "^0.16.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  }
+}
